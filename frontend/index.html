@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub | Student Productivity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">StudentHub</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#tasks">Tasks</a></li>
+                <li><a href="#attendance">Attendance</a></li>
+                <li><a href="#notes">My Notes</a></li>
+                <li><a href="#planner">Study Planner</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+
+            <button class="login-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Organize Your Student Life</h1>
+
+                <p>
+                    Manage your assignments, track attendance,
+                    organize notes and plan your studies — all in one place.
+                </p>
+
+                <button class="get-started-btn">Get Started</button>
+            </div>
+        </section>
+
+
+<!-- Student Dashboard -->
+<section class="dashboard" id="dashboard">
+
+    <div class="dashboard-heading">
+        <h2>Welcome to Your Dashboard 👋</h2>
+        <p>Here's an overview of your academic progress.</p>
+    </div>
+
+    <!-- Dashboard Statistics -->
+    <div class="dashboard-stats">
+
+        <div class="stat-card">
+            <h3>6</h3>
+            <p>Total Subjects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>4</h3>
+            <p>Pending Assignments</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>85%</h3>
+            <p>Attendance</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>3</h3>
+            <p>Upcoming Deadlines</p>
+        </div>
+
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="recent-activity">
+        <h2>Upcoming Tasks</h2>
+
+        <div class="task-item">
+            <span>Complete Java Assignment</span>
+            <span class="task-date">Tomorrow</span>
+        </div>
+
+        <div class="task-item">
+            <span>Prepare Database Notes</span>
+            <span class="task-date">In 2 Days</span>
+        </div>
+
+        <div class="task-item">
+            <span>Software Engineering Project</span>
+            <span class="task-date">Next Week</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Assignment Manager -->
+<section class="assignment-section" id="tasks">
+
+    <div class="assignment-heading">
+        <h2>Assignment Manager 📝</h2>
+        <p>Keep track of your assignments and deadlines.</p>
+    </div>
+
+    <!-- Add Assignment Form -->
+    <div class="assignment-form">
+
+        <input
+            type="text"
+            id="assignmentInput"
+            placeholder="Enter assignment name"
+        >
+
+        <input
+            type="date"
+            id="assignmentDate"
+        >
+
+        <button id="addAssignmentBtn">
+            Add Assignment
+        </button>
+
+    </div>
+
+    <!-- Assignment List -->
+    <div class="assignment-list">
+        <h3>My Assignments</h3>
+
+        <div id="assignmentList">
+            <p class="empty-message">No assignments added yet.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Attendance Tracker -->
+<section class="attendance-section" id="attendance">
+
+    <div class="attendance-heading">
+        <h2>Attendance Tracker 📊</h2>
+        <p>Track your attendance and monitor your academic progress.</p>
+    </div>
+
+    <!-- Add Subject -->
+    <div class="subject-form">
+
+        <input
+            type="text"
+            id="subjectInput"
+            placeholder="Enter subject name"
+        >
+
+        <button id="addSubjectBtn">
+            Add Subject
+        </button>
+
+    </div>
+
+    <!-- Attendance Summary -->
+    <div class="attendance-summary">
+
+        <div class="attendance-card">
+            <h3 id="totalClasses">0</h3>
+            <p>Total Classes</p>
+        </div>
+
+        <div class="attendance-card">
+            <h3 id="classesAttended">0</h3>
+            <p>Classes Attended</p>
+        </div>
+
+        <div class="attendance-card">
+            <h3 id="attendancePercentage">0%</h3>
+            <p>Overall Attendance</p>
+        </div>
+
+    </div>
+
+    <!-- Subject Attendance List -->
+    <div class="subject-list">
+
+        <h3>My Subjects</h3>
+
+        <div id="subjectList">
+            <p class="empty-message">No subjects added yet.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Subject Notes Manager -->
+<section class="notes-section" id="notes">
+
+    <div class="notes-heading">
+        <h2>My Subject Notes 📚</h2>
+        <p>Organize your study notes in one place.</p>
+    </div>
+
+    <!-- Add Notes Form -->
+    <div class="notes-form">
+
+        <input
+            type="text"
+            id="noteTitle"
+            placeholder="Enter note title"
+        >
+
+        <input
+            type="text"
+            id="noteSubject"
+            placeholder="Enter subject name"
+        >
+
+        <textarea
+            id="noteContent"
+            placeholder="Write your notes here..."
+            rows="5"
+        ></textarea>
+
+        <button id="saveNoteBtn">
+            Save Note
+        </button>
+
+    </div>
+
+    <!-- Saved Notes -->
+    <div class="saved-notes">
+
+        <h3>My Saved Notes</h3>
+
+        <div id="notesList">
+            <p class="empty-message">No notes saved yet.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Study Planner Section -->
+<section class="study-planner-section" id="planner">
+    <div class="section-heading">
+        <h2>My Study Planner</h2>
+        <p>Plan your study sessions and stay organized.</p>
+    </div>
+
+    <div class="planner-form">
+        <input type="text" id="studySubject" placeholder="Enter subject">
+        <input type="text" id="studyTopic" placeholder="Enter study topic">
+        <input type="date" id="studyDate">
+        <input type="time" id="studyTime">
+
+        <button id="addStudyBtn">Add Study Session</button>
+    </div>
+
+    <div id="studyList" class="study-list">
+        <!-- Study sessions will appear here -->
+    </div>
+</section>
+
+
+
+
+
+        <!-- Features Section -->
+        <section class="features">
+            <h2>Everything You Need to Succeed</h2>
+
+            <div class="feature-container">
+
+                <div class="feature-card">
+                    <h3>📚 Study Planner</h3>
+                    <p>Plan your daily study schedule and stay organized.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📝 Assignment Manager</h3>
+                    <p>Track assignments and never miss a deadline.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📊 Attendance Tracker</h3>
+                    <p>Monitor your attendance across all subjects.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StudentHub. Built for students, by students.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
